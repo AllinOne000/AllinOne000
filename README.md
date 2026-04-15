@@ -1,23 +1,32 @@
-Hi, I'm Aidan LaBrano 👋
-🎓 CS Senior @ Louisiana State University — Cybersecurity Track (Graduating May 2026) | GPA: 3.87 | President's Honor Roll & Dean's List
-🔐 Former Cybersecurity Intern @ Gulf Coast Bank & Trust — designed phishing simulation campaigns for company-wide security awareness training and managed asset documentation
-🛠️ Passionate about penetration testing, malware analysis, and reverse engineering — I enjoy digging into how things break and why
-📍 Based in Baton Rouge, LA | Actively seeking entry-level Cybersecurity & IT roles
+Aidan LaBrano
+Computer Science Senior at Louisiana State University, specializing in Cybersecurity. Graduating May 2026 with a 3.87 GPA. Recipient of the President's Honor Roll and Dean's List honors.
+Interested in penetration testing, malware analysis, and reverse engineering. I enjoy understanding how systems are exploited and building the knowledge to defend them. Currently seeking entry-level Cybersecurity and IT roles.
+Based in Marrero, LA.
 
-💻 Languages & Tools
-Languages: Python · C/C++ · Java · C# · SQL · HTML/CSS
-Security Tools: Kali Linux · Wireshark · IDA Pro · GDB
-Dev Tools: Git · GitHub · VMware · VS Code · Visual Studio · IntelliJ · Unity
-Frameworks: Node.js · Angular
+Experience
+- Cybersecurity Intern — Gulf Coast Bank & Trust (May – July 2024)
+    - Designed and deployed phishing simulation campaigns for company-wide security awareness training.
+    - Documented and organized asset information including printers and Bluetooth connections, and maintained records of cybersecurity vendors and tools used across the organization.
 
-🔭 Projects
-LaCulture — Angular + Node.js web platform helping locals and tourists discover activities around New Orleans and Baton Rouge. Built collaboratively with a team of four.
-GYMRAT — 2D platformer game built in C# and Unity with a team of five. Used GitHub for version control and Jira for task management throughout development.
-Security Labs — Hands-on coursework using Kali Linux, Wireshark, IDA Pro, and GDB. Explored TCP packet analysis, stack smashing, buffer overflow exploits, canary bypasses, and reverse engineered the Michelangelo and DOS-7 viruses through assembly code analysis.
+Projects
+- LaCulture — Angular + Node.js
+Web platform designed to help locals and tourists discover activities in the New Orleans and Baton Rouge area. Built as a team of four, with responsibilities spanning front-end development, feature implementation, and collaborative design decisions.
+- GYMRAT — C#, Unity
+2D platformer game developed collaboratively with a team of five. Used GitHub for version control and Jira to manage tasks and track progress throughout the development cycle.
+- Security Labs — Kali Linux, Wireshark, IDA Pro, GDB
+  - Hands-on coursework covering TCP packet analysis, stack smashing, buffer overflow exploits, and canary bypasses.
+  - Reverse engineered the Michelangelo and DOS-7 viruses through assembly code to understand their behavior and impact.
 
-📚 Relevant Coursework
-Computer Networks · Operating Systems · Systems Programming · Software Vulnerabilities · Malware Analysis & Reverse Engineering · Mobile Security & Applied Cryptography · Artificial Intelligence · Programming Languages
+Technical Skills
+Languages: Python, C/C++, Java, C#, SQL, HTML/CSS
+Security Tools: Kali Linux, Wireshark, IDA Pro, GDB
+Developer Tools: Git, GitHub, VMware, VS Code, Visual Studio, IntelliJ, Unity
+Frameworks: Node.js, Angular
 
-Contact Info
-📧 Email: aidanlouis10@gmail.com
-💼 LinkedIn: Aidan LaBrano
+Relevant Coursework
+Computer Networks, Operating Systems, Systems Programming, Software Vulnerabilities, Malware Analysis & Reverse Engineering, Mobile Security & Applied Cryptography, Artificial Intelligence, Programming Languages
+
+Contact
+
+Email: aidanlouis10@gmail.com
+LinkedIn: Aidan LaBrano
